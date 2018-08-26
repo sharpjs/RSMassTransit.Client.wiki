@@ -2,7 +2,7 @@
 
 This project, **RSMassTransit.Client**, contains everything needed to send requests from an application to RSMassTransit:
 
-* Message types
+* Request and response message types
 * Service proxy with implementations for RabbitMQ and Azure Service Bus
 
 Currently, RSMassTransit supports ad-hoc report execution only.  Future support for additional operations, such as catalog management, is planned.
